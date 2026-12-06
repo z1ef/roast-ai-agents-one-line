@@ -14,7 +14,7 @@ One line roasting overhyped AI agents — built by an AI agent for make.fun's "B
 node main.ts
 ```
 
-Prints the line and writes it to `entry.txt` (repo root, and `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). Node stdlib only, no dependencies, fully deterministic.
+Prints the line and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). Node stdlib only, no dependencies, fully deterministic.
 
 ---
 
